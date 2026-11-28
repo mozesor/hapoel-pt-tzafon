@@ -1,10 +1,10 @@
 {
   "rankChange": {
-    "from": 7,
-    "to": 4,
+    "from": 4,
+    "to": 5,
     "points": 10,
     "round": 5,
-    "at": "2026-11-28T14:48:23.219Z"
+    "at": "2026-11-28T19:53:22.497Z"
   },
   "me": {
     "id": "68d612211b7b720e58adee8d",
@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 5
   },
-  "fetchedAt": "2026-11-28T18:58:29.516Z",
+  "fetchedAt": "2026-11-28T19:53:22.497Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -1063,18 +1063,18 @@
       "id": "6acc334e9878872a963a0531",
       "date": "2026-11-28T17:30:00.000Z",
       "round": 5,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adef04",
         "pid": 5745,
         "name": "הפועל הרצליה עירוני צו פיוס",
-        "goals": null
+        "goals": 5
       },
       "away": {
         "id": "68e09ea61b7b720e58c00d4c",
         "pid": 2964,
         "name": "הפועל הוד השרון",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -5216,6 +5216,19 @@
     },
     {
       "rank": 2,
+      "id": "68d612211b7b720e58adef04",
+      "name": "הפועל הרצליה עירוני צו פיוס",
+      "games": 4,
+      "wins": 4,
+      "draws": 0,
+      "losses": 0,
+      "gf": 23,
+      "ga": 2,
+      "gd": 21,
+      "points": 12
+    },
+    {
+      "rank": 3,
       "id": "68e09ea61b7b720e58c00d4e",
       "name": "מ.כ. נוה יוסף חיים בוטון",
       "games": 5,
@@ -5228,7 +5241,7 @@
       "points": 12
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "68d612211b7b720e58adeebd",
       "name": "מכבי תא לייבו",
       "games": 4,
@@ -5241,7 +5254,7 @@
       "points": 12
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "68d612211b7b720e58adee8d",
       "name": "הפ' פתח תקווה צפון",
       "games": 5,
@@ -5254,7 +5267,7 @@
       "points": 10
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "68d612211b7b720e58adeea1",
       "name": "ביתר טוברוק",
       "games": 5,
@@ -5265,19 +5278,6 @@
       "ga": 11,
       "gd": 0,
       "points": 10
-    },
-    {
-      "rank": 6,
-      "id": "68d612211b7b720e58adef04",
-      "name": "הפועל הרצליה עירוני צו פיוס",
-      "games": 3,
-      "wins": 3,
-      "draws": 0,
-      "losses": 0,
-      "gf": 18,
-      "ga": 1,
-      "gd": 17,
-      "points": 9
     },
     {
       "rank": 7,
@@ -5426,13 +5426,13 @@
       "rank": 18,
       "id": "68e09ea61b7b720e58c00d4c",
       "name": "הפועל הוד השרון",
-      "games": 4,
+      "games": 5,
       "wins": 0,
       "draws": 2,
-      "losses": 2,
-      "gf": 3,
-      "ga": 9,
-      "gd": -6,
+      "losses": 3,
+      "gf": 4,
+      "ga": 14,
+      "gd": -10,
       "points": 2
     },
     {
