@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 5
   },
-  "fetchedAt": "2026-11-28T14:53:23.269Z",
+  "fetchedAt": "2026-11-28T18:25:47.403Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -1027,18 +1027,18 @@
       "id": "6acc334e9878872a963a052b",
       "date": "2026-11-28T16:30:00.000Z",
       "round": 5,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adef49",
         "pid": 8555,
         "name": "פרו סוקר השרון",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "id": "68d612211b7b720e58adeeff",
         "pid": 7035,
         "name": "הפועל כפס מערב צו פיוס",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -5374,14 +5374,14 @@
       "rank": 14,
       "id": "68d612211b7b720e58adeeff",
       "name": "הפועל כפס מערב צו פיוס",
-      "games": 4,
+      "games": 5,
       "wins": 1,
-      "draws": 2,
+      "draws": 3,
       "losses": 1,
-      "gf": 7,
-      "ga": 7,
+      "gf": 8,
+      "ga": 8,
       "gd": 0,
-      "points": 5
+      "points": 6
     },
     {
       "rank": 15,
@@ -5398,6 +5398,19 @@
     },
     {
       "rank": 16,
+      "id": "68d612211b7b720e58adef49",
+      "name": "פרו סוקר השרון",
+      "games": 5,
+      "wins": 0,
+      "draws": 3,
+      "losses": 2,
+      "gf": 2,
+      "ga": 7,
+      "gd": -5,
+      "points": 3
+    },
+    {
+      "rank": 17,
       "id": "68d612211b7b720e58adef80",
       "name": "הפועל טירת כרמל צו פיוס",
       "games": 4,
@@ -5408,19 +5421,6 @@
       "ga": 14,
       "gd": -11,
       "points": 3
-    },
-    {
-      "rank": 17,
-      "id": "68d612211b7b720e58adef49",
-      "name": "פרו סוקר השרון",
-      "games": 4,
-      "wins": 0,
-      "draws": 2,
-      "losses": 2,
-      "gf": 1,
-      "ga": 6,
-      "gd": -5,
-      "points": 2
     },
     {
       "rank": 18,
