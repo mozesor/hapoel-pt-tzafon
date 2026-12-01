@@ -89,11 +89,16 @@ BEGIN:VEVENT
 UID:6acc334f9878872a963a054b@hapoel-pt-tzafon
 DTSTAMP:20260101T000000Z
 SUMMARY:⚽ הפועל פ״ת צפון נגד הפועל הוד השרון 
- (חוץ) | מועד משוער
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-DESCRIPTION:מחזור 6\nמועד משוער: השעה טרם פורסמה
-  והיום עוד יכול לזוז. היומן יתעדכן לבד
+ (חוץ)
+DTSTART:20261205T083000Z
+DTEND:20261205T100000Z
+LOCATION:הוד השרון גני צבי-תשיעיות
+DESCRIPTION:מחזור 6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:משחק בעוד שעתיים
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6acc334f9878872a963a055e@hapoel-pt-tzafon
