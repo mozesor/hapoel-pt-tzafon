@@ -101,6 +101,17 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:manual-cup-r4-2026-12-12@hapoel-pt-tzafon
+DTSTAMP:20260101T000000Z
+SUMMARY:🏆 גביע: הפועל פ״ת צפון נגד מכבי עמק ח
+ פר (בית) | מועד משוער
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+DESCRIPTION:גביע\, סיבוב ד\nמועד משוער: השעה טרם 
+ פורסמה והיום עוד יכול לזוז. היומן יתעדכן 
+ לבד
+END:VEVENT
+BEGIN:VEVENT
 UID:6acc334f9878872a963a055e@hapoel-pt-tzafon
 DTSTAMP:20260101T000000Z
 SUMMARY:⚽ הפועל פ״ת צפון נגד הפועל חדרה (בית) 
