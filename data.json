@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 5
   },
-  "fetchedAt": "2026-12-02T06:35:26.160Z",
+  "fetchedAt": "2026-12-02T12:33:25.480Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -5579,26 +5579,24 @@
         "cup": true
       },
       {
-        "id": "manual-cup-r4-2026-12-12",
+        "id": "6b100d1f39d5a8649114eea9",
         "date": "2026-12-11T22:00:00.000Z",
         "round": 4,
         "finished": false,
         "home": {
-          "id": "manual:הפ' פתח תקווה צפון",
-          "pid": null,
+          "id": "68d612211b7b720e58adee8d",
+          "pid": 6174,
           "name": "הפ' פתח תקווה צפון",
           "goals": null
         },
         "away": {
-          "id": "manual:מכבי עמק חפר",
-          "pid": null,
+          "id": "68d612211b7b720e58adef52",
+          "pid": 1107,
           "name": "מכבי עמק חפר",
           "goals": null
         },
-        "manual": true,
-        "note": "לפי אתר ההתאחדות. השעה והמגרש יפורסמו בהמשך.",
-        "cup": true,
-        "roundName": "סיבוב ד"
+        "roundName": "סיבוב ד",
+        "cup": true
       }
     ],
     "all": [
@@ -8960,6 +8958,262 @@
           "pid": 1477,
           "name": "אגודת ספורט נורדיה ירושלים צו פיוס",
           "goals": 2
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eea2",
+        "date": "2026-12-11T22:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 6597,
+          "name": "מ.ס. קרית ים צו פיוס",
+          "goals": null
+        },
+        "away": {
+          "pid": 5352,
+          "name": "מכבי שוהם",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eea3",
+        "date": "2026-12-11T22:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 5321,
+          "name": "מכבי פת חיים הנדלר",
+          "goals": null
+        },
+        "away": {
+          "pid": 3682,
+          "name": "מ.כ. הפועל גלבוע צו פיוס",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eea4",
+        "date": "2026-12-11T22:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 7035,
+          "name": "הפועל כפס מערב צו פיוס",
+          "goals": null
+        },
+        "away": {
+          "pid": 3685,
+          "name": "מ.ס. עמק חפר דרום צו פיוס",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eea5",
+        "date": "2026-12-11T22:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 2114,
+          "name": "הפועל פרדסייה",
+          "goals": null
+        },
+        "away": {
+          "pid": 2310,
+          "name": "הפ' ניר רמת השרון מרכז",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eea6",
+        "date": "2026-12-11T22:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 4801,
+          "name": "בני יהודה ת'א",
+          "goals": null
+        },
+        "away": {
+          "pid": 2964,
+          "name": "הפועל הוד השרון",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eea7",
+        "date": "2026-12-11T22:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 6016,
+          "name": "מכבי עמישב פת צו פיוס",
+          "goals": null
+        },
+        "away": {
+          "pid": 4007,
+          "name": "גדנע תא מנשה",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eea8",
+        "date": "2026-12-11T22:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 1908,
+          "name": "מכבי תא לייבו",
+          "goals": null
+        },
+        "away": {
+          "pid": 5500,
+          "name": "הפועל חוף הכרמל / ממ",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eea9",
+        "date": "2026-12-11T22:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 6174,
+          "name": "הפ' פתח תקווה צפון",
+          "goals": null
+        },
+        "away": {
+          "pid": 1107,
+          "name": "מכבי עמק חפר",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eeaa",
+        "date": "2026-12-11T22:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 1179,
+          "name": "מכבי קרית מלאכי צו פיוס",
+          "goals": null
+        },
+        "away": {
+          "pid": 5331,
+          "name": "מ.ס.קדימה צורן",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eeab",
+        "date": "2026-12-11T22:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 3055,
+          "name": "ביתר י-ם 1 צו פיוס",
+          "goals": null
+        },
+        "away": {
+          "pid": 4213,
+          "name": "מ.כ. נוה יוסף חיים בוטון",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eeac",
+        "date": "2026-12-11T22:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 6869,
+          "name": "הפועל רג צפון",
+          "goals": null
+        },
+        "away": {
+          "pid": 2336,
+          "name": "הפועל חיפה 1",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eead",
+        "date": "2026-12-11T22:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 2811,
+          "name": "הפועל רג דרום",
+          "goals": null
+        },
+        "away": {
+          "pid": 3059,
+          "name": "הפועל ברנר צו פיוס",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eeae",
+        "date": "2026-12-11T22:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 1296,
+          "name": "מכבי נתניה",
+          "goals": null
+        },
+        "away": {
+          "pid": 2460,
+          "name": "הפ' כפס שמעון",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eeaf",
+        "date": "2026-12-11T22:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 1629,
+          "name": "מכבי חיפה גולדשנפלד",
+          "goals": null
+        },
+        "away": {
+          "pid": 1055,
+          "name": "מכבי חיפה עודד",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eeb0",
+        "date": "2026-12-11T22:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 2912,
+          "name": "הפ' תא יאיר לרמן",
+          "goals": null
+        },
+        "away": {
+          "pid": 8132,
+          "name": "מכבי השקמה חן דרום צו פיוס",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eeb1",
+        "date": "2026-12-11T22:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 1263,
+          "name": "מכבי תל אביב עוז",
+          "goals": null
+        },
+        "away": {
+          "pid": 1097,
+          "name": "מ.ס. אשדוד סולומון",
+          "goals": null
         }
       }
     ]
