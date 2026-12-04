@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 2
   },
-  "fetchedAt": "2026-12-04T12:13:24.543Z",
+  "fetchedAt": "2026-12-04T12:23:24.534Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -1111,83 +1111,6 @@
         "pid": 7461,
         "name": "מכבי ע. קרית אתא צו פיוס",
         "goals": 0
-      }
-    },
-    {
-      "id": "6acc334f9878872a963a0553",
-      "date": "2026-12-05T07:00:00.000Z",
-      "round": 6,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adeebd",
-        "pid": 1908,
-        "name": "מכבי תא לייבו",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adef49",
-        "pid": 8555,
-        "name": "פרו סוקר השרון",
-        "goals": null
-      }
-    },
-    {
-      "id": "6acc334f9878872a963a054b",
-      "date": "2026-12-05T08:30:00.000Z",
-      "round": 6,
-      "finished": false,
-      "home": {
-        "id": "68e09ea61b7b720e58c00d4c",
-        "pid": 2964,
-        "name": "הפועל הוד השרון",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adee8d",
-        "pid": 6174,
-        "name": "הפ' פתח תקווה צפון",
-        "goals": null
-      },
-      "ifa": {
-        "date": "2026-12-05",
-        "time": null,
-        "venue": null
-      }
-    },
-    {
-      "id": "6acc334f9878872a963a0549",
-      "date": "2026-12-05T11:30:00.000Z",
-      "round": 6,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adee6c",
-        "pid": 1264,
-        "name": "מכבי הרצליה",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adeecb",
-        "pid": 5500,
-        "name": "הפועל חוף הכרמל / ממ",
-        "goals": null
-      }
-    },
-    {
-      "id": "6acc334f9878872a963a0545",
-      "date": "2026-12-05T16:15:00.000Z",
-      "round": 6,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adef80",
-        "pid": 7101,
-        "name": "הפועל טירת כרמל צו פיוס",
-        "goals": null
-      },
-      "away": {
-        "id": "68e09ea61b7b720e58c00d4e",
-        "pid": 4213,
-        "name": "מ.כ. נוה יוסף חיים בוטון",
-        "goals": null
       }
     },
     {
