@@ -13,10 +13,10 @@
   },
   "league": {
     "id": 1286,
-    "name": "ליגת ילדים ג׳ שרון",
-    "currentRound": null
+    "name": "ליגת ילדים ג' שרון",
+    "currentRound": 6
   },
-  "fetchedAt": "2026-12-07T09:03:28.299Z",
+  "fetchedAt": "2026-12-07T09:18:26.623Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
