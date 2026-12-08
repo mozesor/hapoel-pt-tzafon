@@ -11,11 +11,15 @@ BEGIN:VEVENT
 UID:6b100d1f39d5a8649114eea9@hapoel-pt-tzafon
 DTSTAMP:20260101T000000Z
 SUMMARY:🏆 גביע: הפועל פ״ת צפון נגד מכבי עמק ח
- פר (בית) | מועד משוער
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-DESCRIPTION:גביע\, סיבוב ד\nמועד משוער: השעה טרם 
- פורסמה והיום עוד יכול לזוז. היומן יתעדכן 
- לבד
+ פר (בית)
+DTSTART:20261212T113000Z
+DTEND:20261212T130000Z
+LOCATION:פתח תקוה סירקין אימונים 2 (סינטטי)
+DESCRIPTION:גביע\, סיבוב ד
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:משחק בעוד שעתיים
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 END:VCALENDAR
