@@ -14,9 +14,9 @@
   "league": {
     "id": 1286,
     "name": "ליגת ילדים ג' שרון",
-    "currentRound": 6
+    "currentRound": 5
   },
-  "fetchedAt": "2026-12-08T20:18:26.846Z",
+  "fetchedAt": "2026-12-09T05:03:26.506Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -8874,22 +8874,6 @@
         }
       },
       {
-        "id": "6b100d1f39d5a8649114eeae",
-        "date": "2026-12-11T22:00:00.000Z",
-        "round": 4,
-        "roundName": "סיבוב ד",
-        "home": {
-          "pid": 1296,
-          "name": "מכבי נתניה",
-          "goals": null
-        },
-        "away": {
-          "pid": 2460,
-          "name": "הפ' כפס שמעון",
-          "goals": null
-        }
-      },
-      {
         "id": "6b100d1f39d5a8649114eeb1",
         "date": "2026-12-12T06:30:00.000Z",
         "round": 4,
@@ -8934,6 +8918,22 @@
         "away": {
           "pid": 1055,
           "name": "מכבי חיפה עודד",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b100d1f39d5a8649114eeae",
+        "date": "2026-12-12T11:00:00.000Z",
+        "round": 4,
+        "roundName": "סיבוב ד",
+        "home": {
+          "pid": 1296,
+          "name": "מכבי נתניה",
+          "goals": null
+        },
+        "away": {
+          "pid": 2460,
+          "name": "הפ' כפס שמעון",
           "goals": null
         }
       },
