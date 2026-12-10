@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 2
   },
-  "fetchedAt": "2026-12-10T12:18:26.526Z",
+  "fetchedAt": "2026-12-10T18:48:31.704Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -1189,36 +1189,36 @@
       "id": "6b15532139d5a8649115de83",
       "date": "2026-12-10T06:30:00.000Z",
       "round": 2,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adef47",
         "pid": 7461,
         "name": "מכבי ע. קרית אתא צו פיוס",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "id": "68d612211b7b720e58adef76",
         "pid": 3685,
         "name": "מ.ס. עמק חפר דרום צו פיוס",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": "6acc334e9878872a963a04e9",
       "date": "2026-12-10T13:00:00.000Z",
       "round": 2,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adeed5",
         "pid": 5130,
         "name": "מכבי ע. כפר יונה צו פיוס",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "id": "68d612211b7b720e58adeecb",
         "pid": 5500,
         "name": "הפועל חוף הכרמל / ממ",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -5168,13 +5168,13 @@
       "rank": 11,
       "id": "68d612211b7b720e58adef76",
       "name": "מ.ס. עמק חפר דרום צו פיוס",
-      "games": 5,
+      "games": 6,
       "wins": 3,
       "draws": 0,
-      "losses": 2,
+      "losses": 3,
       "gf": 14,
-      "ga": 13,
-      "gd": 1,
+      "ga": 14,
+      "gd": 0,
       "points": 9
     },
     {
@@ -5194,13 +5194,13 @@
       "rank": 13,
       "id": "68d612211b7b720e58adeecb",
       "name": "הפועל חוף הכרמל / ממ",
-      "games": 3,
+      "games": 4,
       "wins": 2,
       "draws": 0,
-      "losses": 1,
-      "gf": 7,
-      "ga": 6,
-      "gd": 1,
+      "losses": 2,
+      "gf": 8,
+      "ga": 8,
+      "gd": 0,
       "points": 6
     },
     {
@@ -5218,6 +5218,19 @@
     },
     {
       "rank": 15,
+      "id": "68d612211b7b720e58adeed5",
+      "name": "מכבי ע. כפר יונה צו פיוס",
+      "games": 6,
+      "wins": 2,
+      "draws": 0,
+      "losses": 4,
+      "gf": 12,
+      "ga": 19,
+      "gd": -7,
+      "points": 6
+    },
+    {
+      "rank": 16,
       "id": "68d612211b7b720e58adee6c",
       "name": "מכבי הרצליה",
       "games": 4,
@@ -5230,7 +5243,20 @@
       "points": 5
     },
     {
-      "rank": 16,
+      "rank": 17,
+      "id": "68d612211b7b720e58adef47",
+      "name": "מכבי ע. קרית אתא צו פיוס",
+      "games": 4,
+      "wins": 1,
+      "draws": 1,
+      "losses": 2,
+      "gf": 2,
+      "ga": 15,
+      "gd": -13,
+      "points": 4
+    },
+    {
+      "rank": 18,
       "id": "68d612211b7b720e58adef49",
       "name": "פרו סוקר השרון",
       "games": 5,
@@ -5243,20 +5269,7 @@
       "points": 3
     },
     {
-      "rank": 17,
-      "id": "68d612211b7b720e58adeed5",
-      "name": "מכבי ע. כפר יונה צו פיוס",
-      "games": 5,
-      "wins": 1,
-      "draws": 0,
-      "losses": 4,
-      "gf": 10,
-      "ga": 18,
-      "gd": -8,
-      "points": 3
-    },
-    {
-      "rank": 18,
+      "rank": 19,
       "id": "68d612211b7b720e58adef80",
       "name": "הפועל טירת כרמל צו פיוס",
       "games": 5,
@@ -5269,7 +5282,7 @@
       "points": 3
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "68e09ea61b7b720e58c00d4c",
       "name": "הפועל הוד השרון",
       "games": 5,
@@ -5282,7 +5295,7 @@
       "points": 2
     },
     {
-      "rank": 20,
+      "rank": 21,
       "id": "68e09ea81b7b720e58c00f04",
       "name": "הפועל עליה כפס צו פיוס",
       "games": 6,
@@ -5291,19 +5304,6 @@
       "losses": 5,
       "gf": 8,
       "ga": 22,
-      "gd": -14,
-      "points": 1
-    },
-    {
-      "rank": 21,
-      "id": "68d612211b7b720e58adef47",
-      "name": "מכבי ע. קרית אתא צו פיוס",
-      "games": 3,
-      "wins": 0,
-      "draws": 1,
-      "losses": 2,
-      "gf": 1,
-      "ga": 15,
       "gd": -14,
       "points": 1
     },
