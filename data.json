@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 6
   },
-  "fetchedAt": "2026-12-11T09:35:36.384Z",
+  "fetchedAt": "2026-12-11T12:53:26.776Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -1225,18 +1225,18 @@
       "id": "6acc334f9878872a963a053f",
       "date": "2026-12-11T08:20:00.000Z",
       "round": 6,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adef47",
         "pid": 7461,
         "name": "מכבי ע. קרית אתא צו פיוס",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "id": "6ab9c8e2068ef07a1cafbc1d",
         "pid": 8097,
         "name": "בית''ר חיפה יעקב 2",
-        "goals": null
+        "goals": 1
       }
     },
     {
