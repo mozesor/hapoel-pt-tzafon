@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 6
   },
-  "fetchedAt": "2026-12-12T16:43:22.333Z",
+  "fetchedAt": "2026-12-12T19:48:23.826Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -8954,13 +8954,14 @@
         "home": {
           "pid": 6016,
           "name": "מכבי עמישב פת צו פיוס",
-          "goals": null
+          "goals": 3
         },
         "away": {
           "pid": 4007,
           "name": "גדנע תא מנשה",
-          "goals": null
-        }
+          "goals": 2
+        },
+        "unofficial": true
       },
       {
         "id": "6b100d1f39d5a8649114eeab",
