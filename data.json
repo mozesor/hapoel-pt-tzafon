@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 6
   },
-  "fetchedAt": "2026-12-12T07:35:35.864Z",
+  "fetchedAt": "2026-12-12T08:35:38.433Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -8849,12 +8849,12 @@
         "home": {
           "pid": 1263,
           "name": "מכבי תל אביב עוז",
-          "goals": null
+          "goals": 5
         },
         "away": {
           "pid": 1097,
           "name": "מ.ס. אשדוד סולומון",
-          "goals": null
+          "goals": 1
         }
       },
       {
