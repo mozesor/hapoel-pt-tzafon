@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 6
   },
-  "fetchedAt": "2026-12-12T12:28:22.113Z",
+  "fetchedAt": "2026-12-12T12:35:37.765Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -8871,8 +8871,7 @@
           "pid": 2336,
           "name": "הפועל חיפה 1",
           "goals": 5
-        },
-        "unofficial": true
+        }
       },
       {
         "id": "6b100d1f39d5a8649114eeaf",
