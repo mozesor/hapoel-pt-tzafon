@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 6
   },
-  "fetchedAt": "2026-12-12T19:48:23.826Z",
+  "fetchedAt": "2026-12-12T20:35:38.757Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -8937,14 +8937,13 @@
         "home": {
           "pid": 6174,
           "name": "הפ' פתח תקווה צפון",
-          "goals": 3
+          "goals": 4
         },
         "away": {
           "pid": 1107,
           "name": "מכבי עמק חפר",
-          "goals": 4
-        },
-        "unofficial": true
+          "goals": 3
+        }
       },
       {
         "id": "6b100d1f39d5a8649114eea7",
@@ -8960,8 +8959,7 @@
           "pid": 4007,
           "name": "גדנע תא מנשה",
           "goals": 2
-        },
-        "unofficial": true
+        }
       },
       {
         "id": "6b100d1f39d5a8649114eeab",
