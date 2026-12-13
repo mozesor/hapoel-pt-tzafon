@@ -14,9 +14,9 @@
   "league": {
     "id": 1286,
     "name": "ליגת ילדים ג' שרון",
-    "currentRound": 6
+    "currentRound": 7
   },
-  "fetchedAt": "2026-12-12T20:35:38.757Z",
+  "fetchedAt": "2026-12-13T04:18:41.327Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -5420,13 +5420,13 @@
           "id": "68d612211b7b720e58adee8d",
           "pid": 6174,
           "name": "הפ' פתח תקווה צפון",
-          "goals": 3
+          "goals": 4
         },
         "away": {
           "id": "68d612211b7b720e58adef52",
           "pid": 1107,
           "name": "מכבי עמק חפר",
-          "goals": 4
+          "goals": 3
         },
         "roundName": "סיבוב ד",
         "cup": true
