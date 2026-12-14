@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-13T12:23:21.752Z",
+  "fetchedAt": "2026-12-14T12:33:23.301Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -1240,6 +1240,24 @@
       }
     },
     {
+      "id": "6acc334f9878872a963a0562",
+      "date": "2026-12-18T12:00:00.000Z",
+      "round": 7,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef70",
+        "pid": 6597,
+        "name": "מ.ס. קרית ים צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef20",
+        "pid": 3679,
+        "name": "מכבי עתלית צו פיוס",
+        "goals": null
+      }
+    },
+    {
       "id": "6acc334f9878872a963a0557",
       "date": "2026-12-18T22:00:00.000Z",
       "round": 7,
@@ -1254,24 +1272,6 @@
         "id": "68d612211b7b720e58adef47",
         "pid": 7461,
         "name": "מכבי ע. קרית אתא צו פיוס",
-        "goals": null
-      }
-    },
-    {
-      "id": "6acc334f9878872a963a0558",
-      "date": "2026-12-18T22:00:00.000Z",
-      "round": 7,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adefb3",
-        "pid": 1629,
-        "name": "מכבי חיפה גולדשנפלד",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adeebd",
-        "pid": 1908,
-        "name": "מכבי תא לייבו",
         "goals": null
       }
     },
@@ -1294,47 +1294,6 @@
       }
     },
     {
-      "id": "6acc334f9878872a963a055d",
-      "date": "2026-12-18T22:00:00.000Z",
-      "round": 7,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adef04",
-        "pid": 5745,
-        "name": "הפועל הרצליה עירוני צו פיוס",
-        "goals": null
-      },
-      "away": {
-        "id": "68e09ea61b7b720e58c00d48",
-        "pid": 4187,
-        "name": "מ.כ. נהלל יזרעאל צו פיוס",
-        "goals": null
-      }
-    },
-    {
-      "id": "6acc334f9878872a963a055e",
-      "date": "2026-12-18T22:00:00.000Z",
-      "round": 7,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adee8d",
-        "pid": 6174,
-        "name": "הפ' פתח תקווה צפון",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adef1d",
-        "pid": 5665,
-        "name": "הפועל חדרה",
-        "goals": null
-      },
-      "ifa": {
-        "date": "2026-12-19",
-        "time": null,
-        "venue": null
-      }
-    },
-    {
       "id": "6acc334f9878872a963a0561",
       "date": "2026-12-18T22:00:00.000Z",
       "round": 7,
@@ -1349,24 +1308,6 @@
         "id": "68d612211b7b720e58adee6c",
         "pid": 1264,
         "name": "מכבי הרצליה",
-        "goals": null
-      }
-    },
-    {
-      "id": "6acc334f9878872a963a0562",
-      "date": "2026-12-18T22:00:00.000Z",
-      "round": 7,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adef70",
-        "pid": 6597,
-        "name": "מ.ס. קרית ים צו פיוס",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adef20",
-        "pid": 3679,
-        "name": "מכבי עתלית צו פיוס",
         "goals": null
       }
     },
@@ -1425,6 +1366,47 @@
       }
     },
     {
+      "id": "6acc334f9878872a963a0558",
+      "date": "2026-12-19T08:30:00.000Z",
+      "round": 7,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adefb3",
+        "pid": 1629,
+        "name": "מכבי חיפה גולדשנפלד",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeebd",
+        "pid": 1908,
+        "name": "מכבי תא לייבו",
+        "goals": null
+      }
+    },
+    {
+      "id": "6acc334f9878872a963a055e",
+      "date": "2026-12-19T08:30:00.000Z",
+      "round": 7,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adee8d",
+        "pid": 6174,
+        "name": "הפ' פתח תקווה צפון",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef1d",
+        "pid": 5665,
+        "name": "הפועל חדרה",
+        "goals": null
+      },
+      "ifa": {
+        "date": "2026-12-19",
+        "time": null,
+        "venue": null
+      }
+    },
+    {
       "id": "6acc334f9878872a963a0560",
       "date": "2026-12-19T11:45:00.000Z",
       "round": 7,
@@ -1439,6 +1421,24 @@
         "id": "68e09ea61b7b720e58c00d4c",
         "pid": 2964,
         "name": "הפועל הוד השרון",
+        "goals": null
+      }
+    },
+    {
+      "id": "6acc334f9878872a963a055d",
+      "date": "2026-12-21T15:50:00.000Z",
+      "round": 7,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef04",
+        "pid": 5745,
+        "name": "הפועל הרצליה עירוני צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68e09ea61b7b720e58c00d48",
+        "pid": 4187,
+        "name": "מ.כ. נהלל יזרעאל צו פיוס",
         "goals": null
       }
     },
