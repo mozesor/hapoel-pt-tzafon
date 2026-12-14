@@ -98,12 +98,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6acc334f9878872a963a055e@hapoel-pt-tzafon
 DTSTAMP:20260101T000000Z
-SUMMARY:⚽ הפועל פ״ת צפון נגד הפועל חדרה (בית) 
- | מועד משוער
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-DESCRIPTION:מחזור 7\nמועד משוער: השעה טרם פורסמה
-  והיום עוד יכול לזוז. היומן יתעדכן לבד
+SUMMARY:⚽ הפועל פ״ת צפון נגד הפועל חדרה (בית)
+DTSTART:20261219T083000Z
+DTEND:20261219T100000Z
+LOCATION:פתח תקוה מושבה דרומי
+DESCRIPTION:מחזור 7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:משחק בעוד שעתיים
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6acc334f9878872a963a057b@hapoel-pt-tzafon
