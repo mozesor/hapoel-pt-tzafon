@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-15T12:33:29.539Z",
+  "fetchedAt": "2026-12-15T19:35:32.511Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -10497,12 +10497,12 @@
         "home": {
           "pid": 2114,
           "name": "הפועל פרדסייה",
-          "goals": null
+          "goals": 0
         },
         "away": {
           "pid": 2310,
           "name": "הפ' ניר רמת השרון מרכז",
-          "goals": null
+          "goals": 2
         }
       },
       {
