@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-18T13:13:29.612Z",
+  "fetchedAt": "2026-12-18T21:03:29.172Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -1261,18 +1261,18 @@
       "id": "6acc334f9878872a963a0562",
       "date": "2026-12-18T12:00:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adef70",
         "pid": 6597,
         "name": "מ.ס. קרית ים צו פיוס",
-        "goals": null
+        "goals": 7
       },
       "away": {
         "id": "68d612211b7b720e58adef20",
         "pid": 3679,
         "name": "מכבי עתלית צו פיוס",
-        "goals": null
+        "goals": 0
       }
     },
     {
@@ -6574,6 +6574,19 @@
     },
     {
       "rank": 3,
+      "id": "68d612211b7b720e58adef70",
+      "name": "מ.ס. קרית ים צו פיוס",
+      "games": 7,
+      "wins": 5,
+      "draws": 0,
+      "losses": 2,
+      "gf": 23,
+      "ga": 16,
+      "gd": 7,
+      "points": 15
+    },
+    {
+      "rank": 4,
       "id": "68d612211b7b720e58adef04",
       "name": "הפועל הרצליה עירוני צו פיוס",
       "games": 4,
@@ -6586,7 +6599,7 @@
       "points": 12
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "68e09ea61b7b720e58c00d55",
       "name": "הפועל חיפה 1",
       "games": 5,
@@ -6599,7 +6612,7 @@
       "points": 12
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "68e09ea61b7b720e58c00d4e",
       "name": "מ.כ. נוה יוסף חיים בוטון",
       "games": 5,
@@ -6609,19 +6622,6 @@
       "gf": 26,
       "ga": 8,
       "gd": 18,
-      "points": 12
-    },
-    {
-      "rank": 6,
-      "id": "68d612211b7b720e58adef70",
-      "name": "מ.ס. קרית ים צו פיוס",
-      "games": 6,
-      "wins": 4,
-      "draws": 0,
-      "losses": 2,
-      "gf": 16,
-      "ga": 16,
-      "gd": 0,
       "points": 12
     },
     {
@@ -6836,13 +6836,13 @@
       "rank": 23,
       "id": "68d612211b7b720e58adef20",
       "name": "מכבי עתלית צו פיוס",
-      "games": 4,
+      "games": 5,
       "wins": 0,
       "draws": 0,
-      "losses": 4,
+      "losses": 5,
       "gf": 2,
-      "ga": 24,
-      "gd": -22,
+      "ga": 31,
+      "gd": -29,
       "points": 0
     },
     {
