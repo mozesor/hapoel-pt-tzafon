@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-17T02:46:34.863Z",
+  "fetchedAt": "2026-12-18T05:03:32.627Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -1276,24 +1276,6 @@
       }
     },
     {
-      "id": "6acc334f9878872a963a0558",
-      "date": "2026-12-19T08:30:00.000Z",
-      "round": 7,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adefb3",
-        "pid": 1629,
-        "name": "מכבי חיפה גולדשנפלד",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adeebd",
-        "pid": 1908,
-        "name": "מכבי תא לייבו",
-        "goals": null
-      }
-    },
-    {
       "id": "6acc334f9878872a963a055e",
       "date": "2026-12-19T08:30:00.000Z",
       "round": 7,
@@ -1331,6 +1313,24 @@
         "id": "68e09ea61b7b720e58c00d4c",
         "pid": 2964,
         "name": "הפועל הוד השרון",
+        "goals": null
+      }
+    },
+    {
+      "id": "6acc334f9878872a963a0558",
+      "date": "2026-12-19T15:00:00.000Z",
+      "round": 7,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adefb3",
+        "pid": 1629,
+        "name": "מכבי חיפה גולדשנפלד",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeebd",
+        "pid": 1908,
+        "name": "מכבי תא לייבו",
         "goals": null
       }
     },
