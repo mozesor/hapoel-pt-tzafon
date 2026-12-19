@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-19T11:13:28.372Z",
+  "fetchedAt": "2026-12-19T13:48:28.476Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -1302,18 +1302,18 @@
       "id": "6acc334f9878872a963a0560",
       "date": "2026-12-19T11:45:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adeecb",
         "pid": 5500,
         "name": "הפועל חוף הכרמל / ממ",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "id": "68e09ea61b7b720e58c00d4c",
         "pid": 2964,
         "name": "הפועל הוד השרון",
-        "goals": null
+        "goals": 1
       }
     },
     {
