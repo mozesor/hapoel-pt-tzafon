@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-19T13:53:28.419Z",
+  "fetchedAt": "2026-12-19T16:38:35.682Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -1320,18 +1320,18 @@
       "id": "6acc334f9878872a963a0558",
       "date": "2026-12-19T15:00:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adefb3",
         "pid": 1629,
         "name": "מכבי חיפה גולדשנפלד",
-        "goals": null
+        "goals": 4
       },
       "away": {
         "id": "68d612211b7b720e58adeebd",
         "pid": 1908,
         "name": "מכבי תא לייבו",
-        "goals": null
+        "goals": 3
       }
     },
     {
@@ -6550,13 +6550,13 @@
       "rank": 1,
       "id": "68d612211b7b720e58adeebd",
       "name": "מכבי תא לייבו",
-      "games": 5,
+      "games": 6,
       "wins": 5,
       "draws": 0,
-      "losses": 0,
-      "gf": 34,
-      "ga": 6,
-      "gd": 28,
+      "losses": 1,
+      "gf": 37,
+      "ga": 10,
+      "gd": 27,
       "points": 15
     },
     {
@@ -6587,6 +6587,19 @@
     },
     {
       "rank": 4,
+      "id": "68d612211b7b720e58adefb3",
+      "name": "מכבי חיפה גולדשנפלד",
+      "games": 6,
+      "wins": 4,
+      "draws": 2,
+      "losses": 0,
+      "gf": 26,
+      "ga": 11,
+      "gd": 15,
+      "points": 14
+    },
+    {
+      "rank": 5,
       "id": "68d612211b7b720e58adef04",
       "name": "הפועל הרצליה עירוני צו פיוס",
       "games": 4,
@@ -6599,7 +6612,7 @@
       "points": 12
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "68e09ea61b7b720e58c00d55",
       "name": "הפועל חיפה 1",
       "games": 5,
@@ -6612,7 +6625,7 @@
       "points": 12
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "68e09ea61b7b720e58c00d4e",
       "name": "מ.כ. נוה יוסף חיים בוטון",
       "games": 5,
@@ -6623,19 +6636,6 @@
       "ga": 8,
       "gd": 18,
       "points": 12
-    },
-    {
-      "rank": 7,
-      "id": "68d612211b7b720e58adefb3",
-      "name": "מכבי חיפה גולדשנפלד",
-      "games": 5,
-      "wins": 3,
-      "draws": 2,
-      "losses": 0,
-      "gf": 22,
-      "ga": 8,
-      "gd": 14,
-      "points": 11
     },
     {
       "rank": 8,
