@@ -14,9 +14,9 @@
   "league": {
     "id": 1286,
     "name": "ליגת ילדים ג' שרון",
-    "currentRound": 7
+    "currentRound": 4
   },
-  "fetchedAt": "2026-12-21T18:35:44.471Z",
+  "fetchedAt": "2026-12-22T05:03:47.841Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -1533,24 +1533,6 @@
       }
     },
     {
-      "id": "6acc334f9878872a963a0581",
-      "date": "2026-12-25T22:00:00.000Z",
-      "round": 8,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adef49",
-        "pid": 8555,
-        "name": "פרו סוקר השרון",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adefb3",
-        "pid": 1629,
-        "name": "מכבי חיפה גולדשנפלד",
-        "goals": null
-      }
-    },
-    {
       "id": "6acc334f9878872a963a0579",
       "date": "2026-12-26T14:00:00.000Z",
       "round": 8,
@@ -1565,6 +1547,24 @@
         "id": "68d612211b7b720e58adeecb",
         "pid": 5500,
         "name": "הפועל חוף הכרמל / ממ",
+        "goals": null
+      }
+    },
+    {
+      "id": "6acc334f9878872a963a0581",
+      "date": "2026-12-26T14:30:00.000Z",
+      "round": 8,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef49",
+        "pid": 8555,
+        "name": "פרו סוקר השרון",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adefb3",
+        "pid": 1629,
+        "name": "מכבי חיפה גולדשנפלד",
         "goals": null
       }
     },
