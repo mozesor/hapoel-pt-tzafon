@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-23T19:35:35.856Z",
+  "fetchedAt": "2026-12-23T21:18:32.980Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -1410,36 +1410,36 @@
       "id": "6acc334f9878872a963a0568",
       "date": "2026-12-23T15:45:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68e09ea61b7b720e58c00d55",
         "pid": 2336,
         "name": "הפועל חיפה 1",
-        "goals": null
+        "goals": 6
       },
       "away": {
         "id": "68d612211b7b720e58adeed5",
         "pid": 5130,
         "name": "מכבי ע. כפר יונה צו פיוס",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": "6acc334f9878872a963a055a",
       "date": "2026-12-23T16:45:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adeead",
         "pid": 5167,
         "name": "הפועל תא צפון",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "id": "68d612211b7b720e58adeeff",
         "pid": 7035,
         "name": "הפועל כפס מערב צו פיוס",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -6548,6 +6548,32 @@
   "standings": [
     {
       "rank": 1,
+      "id": "68e09ea61b7b720e58c00d55",
+      "name": "הפועל חיפה 1",
+      "games": 7,
+      "wins": 6,
+      "draws": 0,
+      "losses": 1,
+      "gf": 40,
+      "ga": 14,
+      "gd": 26,
+      "points": 18
+    },
+    {
+      "rank": 2,
+      "id": "68d612211b7b720e58adeead",
+      "name": "הפועל תא צפון",
+      "games": 6,
+      "wins": 6,
+      "draws": 0,
+      "losses": 0,
+      "gf": 25,
+      "ga": 5,
+      "gd": 20,
+      "points": 18
+    },
+    {
+      "rank": 3,
       "id": "68d612211b7b720e58adeebd",
       "name": "מכבי תא לייבו",
       "games": 6,
@@ -6560,7 +6586,7 @@
       "points": 15
     },
     {
-      "rank": 2,
+      "rank": 4,
       "id": "68d612211b7b720e58adef04",
       "name": "הפועל הרצליה עירוני צו פיוס",
       "games": 5,
@@ -6570,32 +6596,6 @@
       "gf": 26,
       "ga": 3,
       "gd": 23,
-      "points": 15
-    },
-    {
-      "rank": 3,
-      "id": "68e09ea61b7b720e58c00d55",
-      "name": "הפועל חיפה 1",
-      "games": 6,
-      "wins": 5,
-      "draws": 0,
-      "losses": 1,
-      "gf": 34,
-      "ga": 13,
-      "gd": 21,
-      "points": 15
-    },
-    {
-      "rank": 4,
-      "id": "68d612211b7b720e58adeead",
-      "name": "הפועל תא צפון",
-      "games": 5,
-      "wins": 5,
-      "draws": 0,
-      "losses": 0,
-      "gf": 22,
-      "ga": 4,
-      "gd": 18,
       "points": 15
     },
     {
@@ -6745,26 +6745,26 @@
       "rank": 16,
       "id": "68d612211b7b720e58adeeff",
       "name": "הפועל כפס מערב צו פיוס",
-      "games": 5,
+      "games": 6,
       "wins": 1,
       "draws": 3,
-      "losses": 1,
-      "gf": 8,
-      "ga": 8,
-      "gd": 0,
+      "losses": 2,
+      "gf": 9,
+      "ga": 11,
+      "gd": -2,
       "points": 6
     },
     {
       "rank": 17,
       "id": "68d612211b7b720e58adeed5",
       "name": "מכבי ע. כפר יונה צו פיוס",
-      "games": 6,
+      "games": 7,
       "wins": 2,
       "draws": 0,
-      "losses": 4,
-      "gf": 12,
-      "ga": 19,
-      "gd": -7,
+      "losses": 5,
+      "gf": 13,
+      "ga": 25,
+      "gd": -12,
       "points": 6
     },
     {
