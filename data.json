@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-24T14:35:32.507Z",
+  "fetchedAt": "2026-12-24T15:10:30.254Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -6946,7 +6946,7 @@
       {
         "id": "manual-cup-r0-2027-01-02",
         "date": "2027-01-01T22:00:00.000Z",
-        "round": 0,
+        "round": 5,
         "finished": false,
         "home": {
           "id": "manual:הפ' פתח תקווה צפון",
@@ -6963,7 +6963,7 @@
         "manual": true,
         "note": "לפי אתר ההתאחדות. השעה והמגרש יפורסמו בהמשך.",
         "cup": true,
-        "roundName": "סיבוב 0"
+        "roundName": "שמינית גמר"
       }
     ],
     "all": [
