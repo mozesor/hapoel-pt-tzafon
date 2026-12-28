@@ -119,12 +119,16 @@ BEGIN:VEVENT
 UID:6b2dd2dd89156e447b20ae5e@hapoel-pt-tzafon
 DTSTAMP:20260101T000000Z
 SUMMARY:🏆 גביע: הפועל פ״ת צפון נגד קרית ים (ב
- ית) | מועד משוער
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-DESCRIPTION:גביע\, שמינית גמר\nמועד משוער: השעה 
- טרם פורסמה והיום עוד יכול לזוז. היומן יתע
- דכן לבד
+ ית)
+DTSTART:20270105T154500Z
+DTEND:20270105T171500Z
+LOCATION:פתח תקוה מושבה דרומי
+DESCRIPTION:גביע\, שמינית גמר
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:משחק בעוד שעתיים
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6acc334f9878872a963a058a@hapoel-pt-tzafon
