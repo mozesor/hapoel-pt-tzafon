@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-28T12:33:48.848Z",
+  "fetchedAt": "2026-12-28T19:03:42.530Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -1631,18 +1631,18 @@
       "id": "6acc334f9878872a963a0564",
       "date": "2026-12-28T17:00:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68e09ea61b7b720e58c00d4e",
         "pid": 4213,
         "name": "מ.כ. נוה יוסף חיים בוטון",
-        "goals": null
+        "goals": 8
       },
       "away": {
         "id": "68d612211b7b720e58adef52",
         "pid": 1107,
         "name": "מכבי עמק חפר",
-        "goals": null
+        "goals": 3
       }
     },
     {
@@ -6574,6 +6574,19 @@
     },
     {
       "rank": 3,
+      "id": "68e09ea61b7b720e58c00d4e",
+      "name": "מ.כ. נוה יוסף חיים בוטון",
+      "games": 7,
+      "wins": 6,
+      "draws": 0,
+      "losses": 1,
+      "gf": 39,
+      "ga": 12,
+      "gd": 27,
+      "points": 18
+    },
+    {
+      "rank": 4,
       "id": "68d612211b7b720e58adef70",
       "name": "מ.ס. קרית ים צו פיוס",
       "games": 8,
@@ -6586,7 +6599,7 @@
       "points": 18
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "68d612211b7b720e58adefb3",
       "name": "מכבי חיפה גולדשנפלד",
       "games": 7,
@@ -6599,7 +6612,7 @@
       "points": 17
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "68d612211b7b720e58adeebd",
       "name": "מכבי תא לייבו",
       "games": 7,
@@ -6612,7 +6625,7 @@
       "points": 16
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "68d612211b7b720e58adef04",
       "name": "הפועל הרצליה עירוני צו פיוס",
       "games": 6,
@@ -6623,19 +6636,6 @@
       "ga": 3,
       "gd": 23,
       "points": 16
-    },
-    {
-      "rank": 7,
-      "id": "68e09ea61b7b720e58c00d4e",
-      "name": "מ.כ. נוה יוסף חיים בוטון",
-      "games": 6,
-      "wins": 5,
-      "draws": 0,
-      "losses": 1,
-      "gf": 31,
-      "ga": 9,
-      "gd": 22,
-      "points": 15
     },
     {
       "rank": 8,
@@ -6706,13 +6706,13 @@
       "rank": 13,
       "id": "68d612211b7b720e58adef52",
       "name": "מכבי עמק חפר",
-      "games": 6,
+      "games": 7,
       "wins": 3,
       "draws": 0,
-      "losses": 3,
-      "gf": 18,
-      "ga": 10,
-      "gd": 8,
+      "losses": 4,
+      "gf": 21,
+      "ga": 18,
+      "gd": 3,
       "points": 9
     },
     {
