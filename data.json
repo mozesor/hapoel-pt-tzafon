@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' שרון",
     "currentRound": 8
   },
-  "fetchedAt": "2026-12-29T12:33:32.882Z",
+  "fetchedAt": "2026-12-29T17:48:31.471Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef04",
@@ -1649,18 +1649,18 @@
       "id": "6acc334f9878872a963a056e",
       "date": "2026-12-29T16:00:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68e09ea81b7b720e58c00f04",
         "pid": 5200,
         "name": "הפועל עליה כפס צו פיוס",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "id": "68d612211b7b720e58adef47",
         "pid": 7461,
         "name": "מכבי ע. קרית אתא צו פיוס",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -6774,19 +6774,32 @@
     },
     {
       "rank": 17,
-      "id": "68d612211b7b720e58adef47",
-      "name": "מכבי ע. קרית אתא צו פיוס",
-      "games": 6,
+      "id": "68e09ea81b7b720e58c00f04",
+      "name": "הפועל עליה כפס צו פיוס",
+      "games": 8,
       "wins": 2,
       "draws": 1,
-      "losses": 3,
-      "gf": 7,
-      "ga": 19,
-      "gd": -12,
+      "losses": 5,
+      "gf": 19,
+      "ga": 24,
+      "gd": -5,
       "points": 7
     },
     {
       "rank": 18,
+      "id": "68d612211b7b720e58adef47",
+      "name": "מכבי ע. קרית אתא צו פיוס",
+      "games": 7,
+      "wins": 2,
+      "draws": 1,
+      "losses": 4,
+      "gf": 8,
+      "ga": 22,
+      "gd": -14,
+      "points": 7
+    },
+    {
+      "rank": 19,
       "id": "68e09ea61b7b720e58c00d4c",
       "name": "הפועל הוד השרון",
       "games": 7,
@@ -6797,19 +6810,6 @@
       "ga": 18,
       "gd": -8,
       "points": 5
-    },
-    {
-      "rank": 19,
-      "id": "68e09ea81b7b720e58c00f04",
-      "name": "הפועל עליה כפס צו פיוס",
-      "games": 7,
-      "wins": 1,
-      "draws": 1,
-      "losses": 5,
-      "gf": 16,
-      "ga": 23,
-      "gd": -7,
-      "points": 4
     },
     {
       "rank": 20,
