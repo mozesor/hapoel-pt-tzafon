@@ -27,15 +27,6 @@ LOCATION:פתח תקוה סירקין אימונים 2 (סינטטי)
 DESCRIPTION:מחזור 1
 END:VEVENT
 BEGIN:VEVENT
-UID:6ad56e485239c8925a114d10@hapoel-pt-tzafon
-DTSTAMP:20260101T000000Z
-SUMMARY:🏆 גביע: הפועל פ״ת צפון נגד הפועל כפר 
- שלם 15:14 (בית)
-DTSTART:20261024T053000Z
-DTEND:20261024T070000Z
-DESCRIPTION:גביע\, סיבוב ב
-END:VEVENT
-BEGIN:VEVENT
 UID:6acc334e9878872a963a0506@hapoel-pt-tzafon
 DTSTAMP:20260101T000000Z
 SUMMARY:⚽ הפועל פ״ת צפון נגד מכבי עמק חפר 2:1 (
